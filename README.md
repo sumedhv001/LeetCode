@@ -706,6 +706,7 @@
 | [1706-min-cost-to-connect-all-points](https://github.com/HeckerSV01/LeetCode/tree/master/1706-min-cost-to-connect-all-points) |
 | [1732-find-the-highest-altitude](https://github.com/HeckerSV01/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1733-minimum-number-of-people-to-teach](https://github.com/HeckerSV01/LeetCode/tree/master/1733-minimum-number-of-people-to-teach) |
+| [1738-find-kth-largest-xor-coordinate-value](https://github.com/HeckerSV01/LeetCode/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1752-arithmetic-subarrays](https://github.com/HeckerSV01/LeetCode/tree/master/1752-arithmetic-subarrays) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/HeckerSV01/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1753-path-with-minimum-effort](https://github.com/HeckerSV01/LeetCode/tree/master/1753-path-with-minimum-effort) |
@@ -1416,6 +1417,7 @@
 | [1572-subrectangle-queries](https://github.com/HeckerSV01/LeetCode/tree/master/1572-subrectangle-queries) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/HeckerSV01/LeetCode/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/HeckerSV01/LeetCode/tree/master/1605-find-valid-matrix-given-row-and-column-sums) |
+| [1738-find-kth-largest-xor-coordinate-value](https://github.com/HeckerSV01/LeetCode/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1753-path-with-minimum-effort](https://github.com/HeckerSV01/LeetCode/tree/master/1753-path-with-minimum-effort) |
 | [1765-map-of-highest-peak](https://github.com/HeckerSV01/LeetCode/tree/master/1765-map-of-highest-peak) |
 | [1791-richest-customer-wealth](https://github.com/HeckerSV01/LeetCode/tree/master/1791-richest-customer-wealth) |
@@ -1488,6 +1490,7 @@
 | [1014-k-closest-points-to-origin](https://github.com/HeckerSV01/LeetCode/tree/master/1014-k-closest-points-to-origin) |
 | [1285-balance-a-binary-search-tree](https://github.com/HeckerSV01/LeetCode/tree/master/1285-balance-a-binary-search-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/HeckerSV01/LeetCode/tree/master/1382-balance-a-binary-search-tree) |
+| [1738-find-kth-largest-xor-coordinate-value](https://github.com/HeckerSV01/LeetCode/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/HeckerSV01/LeetCode/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3719-longest-balanced-subarray-i](https://github.com/HeckerSV01/LeetCode/tree/master/3719-longest-balanced-subarray-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/HeckerSV01/LeetCode/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -1532,6 +1535,7 @@
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/HeckerSV01/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/HeckerSV01/LeetCode/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 | [1632-number-of-good-ways-to-split-a-string](https://github.com/HeckerSV01/LeetCode/tree/master/1632-number-of-good-ways-to-split-a-string) |
+| [1738-find-kth-largest-xor-coordinate-value](https://github.com/HeckerSV01/LeetCode/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1799-maximize-score-after-n-operations](https://github.com/HeckerSV01/LeetCode/tree/master/1799-maximize-score-after-n-operations) |
 | [1829-maximum-xor-for-each-query](https://github.com/HeckerSV01/LeetCode/tree/master/1829-maximum-xor-for-each-query) |
 | [1947-maximum-compatibility-score-sum](https://github.com/HeckerSV01/LeetCode/tree/master/1947-maximum-compatibility-score-sum) |
@@ -1715,6 +1719,7 @@
 | [1604-least-number-of-unique-integers-after-k-removals](https://github.com/HeckerSV01/LeetCode/tree/master/1604-least-number-of-unique-integers-after-k-removals) |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/HeckerSV01/LeetCode/tree/master/1665-minimum-initial-energy-to-finish-tasks) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/HeckerSV01/LeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1738-find-kth-largest-xor-coordinate-value](https://github.com/HeckerSV01/LeetCode/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1752-arithmetic-subarrays](https://github.com/HeckerSV01/LeetCode/tree/master/1752-arithmetic-subarrays) |
 | [1770-minimum-deletions-to-make-character-frequencies-unique](https://github.com/HeckerSV01/LeetCode/tree/master/1770-minimum-deletions-to-make-character-frequencies-unique) |
 | [1833-maximum-ice-cream-bars](https://github.com/HeckerSV01/LeetCode/tree/master/1833-maximum-ice-cream-bars) |
@@ -1802,6 +1807,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/HeckerSV01/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1485-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/HeckerSV01/LeetCode/tree/master/1485-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/HeckerSV01/LeetCode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1738-find-kth-largest-xor-coordinate-value](https://github.com/HeckerSV01/LeetCode/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1753-path-with-minimum-effort](https://github.com/HeckerSV01/LeetCode/tree/master/1753-path-with-minimum-effort) |
 | [1753-maximum-score-from-removing-stones](https://github.com/HeckerSV01/LeetCode/tree/master/1753-maximum-score-from-removing-stones) |
 | [1792-maximum-average-pass-ratio](https://github.com/HeckerSV01/LeetCode/tree/master/1792-maximum-average-pass-ratio) |
@@ -2159,6 +2165,7 @@
 | [1664-ways-to-make-a-fair-array](https://github.com/HeckerSV01/LeetCode/tree/master/1664-ways-to-make-a-fair-array) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/HeckerSV01/LeetCode/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1732-find-the-highest-altitude](https://github.com/HeckerSV01/LeetCode/tree/master/1732-find-the-highest-altitude) |
+| [1738-find-kth-largest-xor-coordinate-value](https://github.com/HeckerSV01/LeetCode/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1829-maximum-xor-for-each-query](https://github.com/HeckerSV01/LeetCode/tree/master/1829-maximum-xor-for-each-query) |
 | [1872-stone-game-viii](https://github.com/HeckerSV01/LeetCode/tree/master/1872-stone-game-viii) |
 | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/HeckerSV01/LeetCode/tree/master/1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
@@ -2875,6 +2882,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/HeckerSV01/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/HeckerSV01/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [1014-k-closest-points-to-origin](https://github.com/HeckerSV01/LeetCode/tree/master/1014-k-closest-points-to-origin) |
+| [1738-find-kth-largest-xor-coordinate-value](https://github.com/HeckerSV01/LeetCode/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 ## Randomized
 |  |
 | ------- |
