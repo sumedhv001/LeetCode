@@ -3190,6 +3190,7 @@
 |  |
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/HeckerSV01/LeetCode/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [1791-find-center-of-star-graph](https://github.com/HeckerSV01/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/HeckerSV01/LeetCode/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/HeckerSV01/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/HeckerSV01/LeetCode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
